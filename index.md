@@ -77,3 +77,4 @@ _"Opportunities don't happen. You create them." — Chris Grosser_
 
 ## Projects
 Check out my step-by-step guide to creating this profile: [Setting Up My E-Portfolio](portfolio_guide/index.md)
+- [OM 620: Supply Chain Analytics](om-620.md)
