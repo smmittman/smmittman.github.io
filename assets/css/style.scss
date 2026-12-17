@@ -2,3 +2,13 @@
 ---
 
 @import "jekyll-theme-minimal";
+
+
+
+header img {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  object-position: top;
+  border-radius: 50%; /* Change to 12px if you prefer softly rounded corners instead of a circle */
+}
