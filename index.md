@@ -10,6 +10,7 @@ Check out my step-by-step guide to creating this profile: [Setting Up My E-Portf
 
 - [OM 620: Safety Stock Calculation Project](om-620.md) — Calculated SKU safety stock across service levels using SQLite queries and Python.
 - [OM 621: Advanced Visual Analytics — Seoul Bike Sharing Analysis](om-621.md) — Explored hourly and seasonal bike-sharing demand trends in Python and built an interactive Power BI report.
+
 ## Technical Skills
 Python (`pandas`, `plotnine`, `sqlite3`) · SQL (SQLite) · Microsoft Power BI · Microsoft Excel · GitHub
 
