@@ -1,8 +1,5 @@
 [← Back to Portfolio Home](/)
 
-# Portfolio Guide
-## Welcome to my how-to!
-
 > **Repository:** [View portfolio source and files in smmittman.github.io](https://github.com/smmittman/smmittman.github.io)
 
 ## Introduction
