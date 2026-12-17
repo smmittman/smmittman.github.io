@@ -12,7 +12,10 @@ Check out my step-by-step guide to creating this profile: [Setting Up My E-Portf
 - [OM 621: Advanced Visual Analytics — Seoul Bike Sharing Analysis](om-621.md) — Explored hourly and seasonal bike-sharing demand trends in Python and built an interactive Power BI report.
 
 ## Technical Skills
-Python (`pandas`, `plotnine`, `sqlite3`) · SQL (SQLite) · Microsoft Power BI · Microsoft Excel · GitHub
+
+**Programming & Data:** Python (pandas, plotnine, sqlite3), SQL (SQLite)
+
+**BI & Productivity:** Microsoft Power BI, Microsoft Excel, GitHub
 
 ## Professional Background
 
