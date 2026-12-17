@@ -7,7 +7,14 @@ independently, creating effective work environments and developing opportunities
 
 _"Opportunities don't happen. You create them." — Chris Grosser_
 
-## <ins>Professional Background<ins>
+## <ins>Professional Background</ins>
+
+**Patient Services Representative**
+
+**Scripps Radiation Therapy, 06/2026 – Present**
+* Coordinate scheduling, patient flow, and clinical resource utilization across multidisciplinary teams to minimize bottlenecks and maintain on-time service delivery.
+* Track operational workflows, documentation, and compliance metrics to support efficient day-to-day throughput and quality assurance.
+* Support inventory and supply readiness for clinical operations, helping ensure critical materials and equipment are available when needed.
 
 **Veterinary Receptionist/Veterinary Assistant**
 
@@ -44,7 +51,7 @@ _"Opportunities don't happen. You create them." — Chris Grosser_
   - Coordinated staffing, catering, sales initiatives, and daily operations while maintaining compliance with safety, cleanliness, and health standards.
 
 
-## <ins>Educational Background<ins>
+## <ins>Educational Background</ins>
 
 **California State University San Marcos, 2026-2027 (in progress)**
   
@@ -77,4 +84,4 @@ _"Opportunities don't happen. You create them." — Chris Grosser_
 
 ## Projects
 Check out my step-by-step guide to creating this profile: [Setting Up My E-Portfolio](portfolio_guide/index.md)
-- [OM 620: Supply Chain Analytics](om-620.md)
+- [OM 620: Safety Stock Calculation Project](om-620.md)
