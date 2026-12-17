@@ -1,8 +1,12 @@
 [← Back to Portfolio Home](/)
 
+# Portfolio Guide
+
 > **Repository:** [View portfolio source and files in smmittman.github.io](https://github.com/smmittman/smmittman.github.io)
 
-## Introduction
+## Welcome to my How-to!
+
+# Introduction
 I created my e-portfolio to showcase my academic projects, professional background, and core skills in business and management. This guide outlines the step-by-step process I followed to build, structure, and customize my personal website using GitHub Pages.
 
 ### Step-by-Step Guide to Setting up my E-Portfolio:
