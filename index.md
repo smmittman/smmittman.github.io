@@ -8,7 +8,7 @@ Self-motivated and enthusiastic professional with experience in the retail, hosp
 
 Check out my step-by-step guide to creating this profile: [Setting Up My E-Portfolio](https://github.com/smmittman/smmittman.github.io/blob/main/portfolio_guide/index.md)
 
-- [OM 620: Safety Stock Calculation Project](https://github.com/smmittman/smmittman.github.io/blob/main/om-620.md) — Calculated SKU safety stock across service levels using SQLite queries and Python.
+- [OM 620: Safety Stock Calculation Project](om-620.md) — Calculated SKU safety stock across service levels using SQLite queries and Python.
 - [OM 621: Advanced Visual Analytics — Seoul Bike Sharing Analysis](om-621.md) — Explored hourly and seasonal bike-sharing demand trends in Python and built an interactive Power BI report.
 ## Technical Skills
 Python (`pandas`, `plotnine`, `sqlite3`) · SQL (SQLite) · Microsoft Power BI · Microsoft Excel · GitHub
