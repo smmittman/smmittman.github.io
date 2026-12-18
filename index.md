@@ -4,6 +4,8 @@ Self-motivated and enthusiastic professional with experience in the retail, hosp
 
 *"Opportunities don't happen. You create them." — Chris Grosser*
 
+---
+
 ## Projects
 
 Check out my step-by-step guide to creating this profile: [Setting Up My E-Portfolio](setting-up-my-e-portfolio.md)
@@ -11,11 +13,15 @@ Check out my step-by-step guide to creating this profile: [Setting Up My E-Portf
 - [OM 620: Tools & Technologies for Business Analytics — Coursework & Assignments](om-620.md) — Calculated SKU safety stock across service levels using SQLite queries and Python.
 - [OM 621: Advanced Visual Analytics — Coursework & Final Presentation](om-621.md) — Executive storytelling & storyboarding (Henry Schein), transportation cost & delay analytics in Python and Power BI, and a Seoul bike rental demand-planning presentation.
 
+---
+
 ## Technical Skills
 
 **Programming & Data:** Python (pandas, plotnine, sqlite3), SQL (SQLite)
 
 **BI & Productivity:** Microsoft Power BI, Microsoft Excel, GitHub
+
+---
 
 ## Professional Background
 
@@ -39,6 +45,8 @@ Check out my step-by-step guide to creating this profile: [Setting Up My E-Portf
 - Budgeted labor and supply expenditures and monitored financial transactions, balancing operational requirements with cost considerations.
 - Led and trained cross-functional service and kitchen teams, implementing accountability and training processes that improved team productivity and operational consistency.
 - Coordinated staffing, catering, sales initiatives, and daily operations while maintaining compliance with safety, cleanliness, and health standards.
+
+---
 
 ## Educational Background
 
