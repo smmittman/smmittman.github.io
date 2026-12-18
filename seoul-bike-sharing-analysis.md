@@ -32,8 +32,13 @@ The analysis pairs exploratory inspection in `seoul_bike_notebook 1.ipynb` with 
 | Operational Implications | Recommendations & next steps | Summary & action callout slides | Practical steps to improve readiness, rebalancing, and service |
 
 ## Visuals & Screenshots
-- ![Demand & Weather Charts](path/to/seoul-bike-charts.png)
-- ![Power BI Dashboard](path/to/seoul-bike-dashboard.png)
+
+<a href="https://raw.githubusercontent.com/smmittman/om-621-assignments/main/seoul-bike-sharing-analysis/plots/Screenshot%202026-12-17%20140000.png">
+  <img src="https://raw.githubusercontent.com/smmittman/om-621-assignments/main/seoul-bike-sharing-analysis/plots/Screenshot%202026-12-17%20140000.png" alt="Demand & Weather Charts" width="48%">
+</a>
+<a href="https://raw.githubusercontent.com/smmittman/om-621-assignments/main/seoul-bike-sharing-analysis/plots/Screenshot%202026-12-17%20140432.png">
+  <img src="https://raw.githubusercontent.com/smmittman/om-621-assignments/main/seoul-bike-sharing-analysis/plots/Screenshot%202026-12-17%20140432.png" alt="Power BI Dashboard" width="48%">
+</a>
 
 ## Repository
 - [om-621-assignments](https://github.com/smmittman/om-621-assignments)
