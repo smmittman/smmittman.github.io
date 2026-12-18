@@ -24,7 +24,7 @@ The analysis pairs exploratory inspection in `seoul_bike_notebook 1.ipynb` with 
 
 ## Storyboard Breakdown
 | Scene | Focus | Visual | Key Message |
-| ----- | ----- | ------ | ----------- |
+| :--- | :--- | :--- | :--- |
 | Hook & Context | System overview & operational stakes | Title & context slides | Why demand variability matters for bike availability and fleet planning |
 | Demand Patterns | Temporal & seasonal rental trends | Hourly, day-of-week, & seasonal charts (`plots/`) | When rental demand peaks and eases across daily and seasonal cycles |
 | Influencing Factors | Weather & condition impacts | Condition comparison charts & Power BI views (`pbi/`) | How weather and operating conditions shift rental volume |
