@@ -8,8 +8,8 @@ Self-motivated and enthusiastic professional with experience in the retail, hosp
 
 Check out my step-by-step guide to creating this profile: [Setting Up My E-Portfolio](setting-up-my-e-portfolio.md)
 
-- [OM 620: Tools & Technologies for Business Analytics — Safety Stock Calculation Project](om-620.md) — Calculated SKU safety stock across service levels using SQLite queries and Python.
-- [OM 621: Advanced Visual Analytics — Projects & Final Presentation](om-621.md) — Executive storytelling & storyboarding (Henry Schein), transportation cost & delay analytics in Python and Power BI, and a Seoul bike rental demand-planning presentation.
+- [OM 620: Tools & Technologies for Business Analytics — Coursework & Assignments](om-620.md) — Calculated SKU safety stock across service levels using SQLite queries and Python.
+- [OM 621: Advanced Visual Analytics — Coursework & Final Presentation](om-621.md) — Executive storytelling & storyboarding (Henry Schein), transportation cost & delay analytics in Python and Power BI, and a Seoul bike rental demand-planning presentation.
 
 ## Technical Skills
 
@@ -54,9 +54,5 @@ Check out my step-by-step guide to creating this profile: [Setting Up My E-Portf
 - Associates Degree in Nutrition
 - GPA: 3.78
 - Dean’s List Honors; Phi Theta Kappa
-
-*Horry Georgetown Technical College, 2006-2008*
-- Completed 27 credit hours towards a Bachelors Degree in Biological Sciences
-- Dean’s List & President’s List
 
 [Visit my LinkedIn](https://www.linkedin.com/in/stefanie-mittman-4a006b3b5/?isSelfProfile=true).
