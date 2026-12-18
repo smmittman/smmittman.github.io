@@ -1,6 +1,6 @@
 # Portfolio
 
-Self-motivated and enthusiastic professional with experience in the retail, hospitality, veterinary healthcare, and outdoor recreation industries. Skilled in building cross-functional teams, demonstrating exceptional communications skills, and making critical decisions during challenging situations. Adaptable and transformational leader and manager with an ability to work independently, creating effective work environments and developing opportunities that further establish organizational goals. Currently pursuing a Master of Science in Supply Chain Analytics at CSUSM, with hands-on experience in Python, SQL, and Power BI.
+Self-motivated and enthusiastic professional with experience in the retail, hospitality, veterinary healthcare, and outdoor recreation industries. Skilled in building cross-functional teams, demonstrating exceptional communication skills, and making critical decisions during challenging situations. Adaptable and transformational leader and manager with an ability to work independently, creating effective work environments and developing opportunities that further establish organizational goals. Currently pursuing a Master of Science in Supply Chain Analytics at CSUSM, with hands-on experience in Python, SQL, and Power BI.
 
 *"Opportunities don't happen. You create them." — Chris Grosser*
 
@@ -17,9 +17,9 @@ Check out my step-by-step guide to creating this profile: [Setting Up My E-Portf
 
 ## Technical Skills
 
-**Programming & Data:** Python (pandas, plotnine, sqlite3), SQL (SQLite)
+- **Programming & Data:** Python (pandas, plotnine, sqlite3), SQL (SQLite)
 
-**BI & Productivity:** Microsoft Power BI, Microsoft Excel, GitHub
+- **BI & Productivity:** Microsoft Power BI, Microsoft Excel, GitHub
 
 ---
 
