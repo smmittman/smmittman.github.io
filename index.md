@@ -8,8 +8,8 @@ Self-motivated and enthusiastic professional with experience in the retail, hosp
 
 Check out my step-by-step guide to creating this profile: [Setting Up My E-Portfolio](setting-up-my-e-portfolio.md)
 
-- [OM 620: Safety Stock Calculation Project](om-620.md) — Calculated SKU safety stock across service levels using SQLite queries and Python.
-- [OM 621: Advanced Visual Analytics — Seoul Bike Sharing Analysis](om-621.md) — Explored hourly and seasonal bike-sharing demand trends in Python and built an interactive Power BI report.
+- [OM 620: Tools & Technologies for Business Analytics — Safety Stock Calculation Project](om-620.md) — Calculated SKU safety stock across service levels using SQLite queries and Python.
+- [OM 621: Advanced Visual Analytics — Projects & Final Presentation](om-621.md) — Executive storytelling & storyboarding (Henry Schein), transportation cost & delay analytics in Python and Power BI, and a Seoul bike rental demand-planning presentation.
 
 ## Technical Skills
 
