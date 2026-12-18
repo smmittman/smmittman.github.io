@@ -19,9 +19,5 @@ Rather than jumping straight into a model, the work establishes the organization
 - **Total Cost Exposure:** Tracks **Actual Invoiced + Estimated Unbilled** transportation costs so leadership sees both settled and pending obligations.
 - **Forecast Error Loop:** Uses `|Actual - Forecast| / Actual` to feed post-invoice actuals back into estimation logic, catching systematic bias by carrier, contract, or urgency tier.
 
-## Visuals & Storyboard Reference
-- ![Henry Schein — 6-Panel Storyboard](path/to/assignment-1-storyboard.png)
-- ![Henry Schein — Proposed Forecasting View](path/to/assignment-1-dashboard-concept.png)
-
 ## Course Repository
 - [om-621-assignments](https://github.com/smmittman/om-621-assignments)
